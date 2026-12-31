@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "dataset": {
+    "path": "data/inscriptions.json",
+    "count": 18,
+    "sha256": "82d1db5d9162a1a4b147dc19f442ce6e67fa391bfc06cb343038324246612536"
+  },
+  "upstream_source": {
+    "repository": "https://github.com/chamarairesh1982/lanka-atlas",
+    "path": "data/atlas-sites.json",
+    "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478"
+  }
+}

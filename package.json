@@ -1,0 +1,20 @@
+{
+  "name": "@lankaatlas/inscription-knowledge-graph",
+  "version": "0.1.0",
+  "description": "Citation-first Sri Lankan Brāhmī & historical inscription knowledge graph with stable lanka:inscription/<id> URNs and SHA-256 provenance pins.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LankaAtlas/inscription-knowledge-graph.git"
+  },
+  "scripts": {
+    "build": "node scripts/build-inscriptions.mjs",
+    "check": "node --check scripts/build-inscriptions.mjs && node --check tests/inscriptions.test.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "npm run check && npm test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
