@@ -1,0 +1,818 @@
+{
+  "schema_version": 1,
+  "generated_from": "chamarairesh1982/lanka-atlas:data/atlas-sites.json",
+  "source_sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+  "count": 18,
+  "inscriptions": [
+    {
+      "id": "lk_ambagamuwa_epigraphy",
+      "urn": "lanka:inscription/lk_ambagamuwa_epigraphy",
+      "site_urn": "lanka:site/lk_ambagamuwa",
+      "site_id": "lk_ambagamuwa",
+      "district_id": "nuwara_eliya",
+      "coordinates": {
+        "lat": 7.0014,
+        "lng": 80.4836
+      },
+      "labels": {
+        "en": "Ambagamuwa Rock Inscription",
+        "si": "අඹගමුව ශිලා ලිපිය (විජයබාහු I)",
+        "ta": "அம்பகமுவ கல்வெட்டு"
+      },
+      "script_period": {
+        "en": "Medieval Sinhala Rock Inscription (11th–12th c. CE)",
+        "si": "මධ්‍යකාලීන සිංහල (ක්‍රි.ව. 11–12 සියවස)"
+      },
+      "diplomatic_excerpt": "Sirisaṅgabo Vijayabāhu ... Samanoḷa siripā",
+      "editorial_gloss": {
+        "en": "Royal endowment by King Vijayabāhu I granting villages and rest-halls for pilgrims ascending Samanola (Sri Pada).",
+        "si": "පළමුවැනි විජයබාහු රජු සමනොළ සිරිපා වන්දනාකරුවන් උදෙසා දානශාලා හා ගම්වර පූජා කිරීමේ රාජකීය වාර්තාව."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_ambagamuwa_epigraphy",
+        "subject_urn": "lanka:inscription/lk_ambagamuwa_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Ambagamuwa Rock Inscription",
+        "object_urn": "lanka:site/lk_ambagamuwa",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "Siddham IN03098 / EZ II",
+            "locator": "lk_ambagamuwa (Medieval Sinhala Rock Inscription (11th–12th c. CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_ambagamuwa",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_bambaragala_epigraphy",
+      "urn": "lanka:inscription/lk_bambaragala_epigraphy",
+      "site_urn": "lanka:site/lk_bambaragala",
+      "site_id": "lk_bambaragala",
+      "district_id": "kandy",
+      "coordinates": {
+        "lat": 7.3025,
+        "lng": 80.7528
+      },
+      "labels": {
+        "en": "Teldeniya Bambaragala Caves",
+        "si": "තෙල්දෙණිය බඹරගල ලෙන් විහාරය",
+        "ta": "பம்பரகல குகைகள் (தெல்தெனியா)"
+      },
+      "script_period": {
+        "en": "Early Brāhmī Cave Inscription (2nd–1st c. BCE)",
+        "si": "පූර්ව බ්‍රාහ්මී ලෙන් ලිපි (ක්‍රි.පූ. 2–1 සියවස)"
+      },
+      "diplomatic_excerpt": "Catudisa sagasa lene",
+      "editorial_gloss": {
+        "en": "Standard cave dedication to the Saṅgha of the four quarters (contains no birthplace reference).",
+        "si": "සිව්දිග සංඝයා වහන්සේට පූජා කළ ලෙන (බුද්ධ උපත පිළිබඳ සඳහනක් මෙහි නොමැත)."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_bambaragala_epigraphy",
+        "subject_urn": "lanka:inscription/lk_bambaragala_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Teldeniya Bambaragala Caves",
+        "object_urn": "lanka:site/lk_bambaragala",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "IAHS Bambaragala",
+            "locator": "lk_bambaragala (Early Brāhmī Cave Inscription (2nd–1st c. BCE))",
+            "source_url": "https://lankaatlas.org/?site=lk_bambaragala",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_gampola_epigraphy",
+      "urn": "lanka:inscription/lk_gampola_epigraphy",
+      "site_urn": "lanka:site/lk_gampola",
+      "site_id": "lk_gampola",
+      "district_id": "kandy",
+      "coordinates": {
+        "lat": 7.1644,
+        "lng": 80.5698
+      },
+      "labels": {
+        "en": "Gampola (Laṅkātilaka & Gaḍalādeṇiya)",
+        "si": "ගම්පොළ (ලංකාතිලක හා ගඩලාදෙණිය)",
+        "ta": "கம்பளை (லங்காதிலக)"
+      },
+      "script_period": {
+        "en": "Bilingual Sinhala–Tamil Rock Inscription (1344 CE)",
+        "si": "සිංහල – දෙමළ ද්විභාෂා පර්වත ලිපිය (ක්‍රි.ව. 1344)"
+      },
+      "diplomatic_excerpt": "Śaka-varṣa 1266 · Senālaṅkādhikāra · Laṅkātilaka",
+      "editorial_gloss": {
+        "en": "Dated 1344 CE bilingual charter recording Minister Senālaṅkādhikāra founding Laṅkātilaka and its land endowments.",
+        "si": "ශක වර්ෂ 1266 (ක්‍රි.ව. 1344) බුවනෙකබාහු IV රජ සමයේ සේනාලංකාධිකාර ඇමැතිවරයා ලංකාතිලක විහාරය කරවා ඉඩම් පූජා කිරීම."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_gampola_epigraphy",
+        "subject_urn": "lanka:inscription/lk_gampola_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Gampola (Laṅkātilaka & Gaḍalādeṇiya)",
+        "object_urn": "lanka:site/lk_gampola",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "IAHS / Lankatilaka 1344",
+            "locator": "lk_gampola (Bilingual Sinhala–Tamil Rock Inscription (1344 CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_gampola",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_godavaya_epigraphy",
+      "urn": "lanka:inscription/lk_godavaya_epigraphy",
+      "site_urn": "lanka:site/lk_godavaya",
+      "site_id": "lk_godavaya",
+      "district_id": "hambantota",
+      "coordinates": {
+        "lat": 6.1092,
+        "lng": 81.0508
+      },
+      "labels": {
+        "en": "Godavaya Ancient Port, Customs Inscription & Shipwreck",
+        "si": "ගොඩවාය පුරාණ වරාය හා රේගු ශිලා ලිපිය",
+        "ta": "கொடவாய பண்டைய துறைமுகம் & சுங்கக் கல்வெட்டு"
+      },
+      "script_period": {
+        "en": "Later Brāhmī Rock Inscription (2nd c. CE)",
+        "si": "පසු බ්‍රාහ්මී ශිලා ලිපිය (ක්‍රි.ව. 2 වන සියවස)"
+      },
+      "diplomatic_excerpt": "Siddham! Godapavata-paṭanahi su[ka] … viharata dini",
+      "editorial_gloss": {
+        "en": "“The customs duties (suka) of the port of Godapavata are granted to the vihāra” — maritime tariff grant of King Gajabāhu I.",
+        "si": "“ගොඩපවත පටුනෙහි රේගු බදු (සුංක) විහාරයට පූජා කරන ලදී” — ගජබාහු I රජුගේ සමුද්‍ර වෙළෙඳ බදු ප්‍රදානය."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_godavaya_epigraphy",
+        "subject_urn": "lanka:inscription/lk_godavaya_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Godavaya Ancient Port, Customs Inscription & Shipwreck",
+        "object_urn": "lanka:site/lk_godavaya",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "Paranavitana, EZ IV / IC Vol. II",
+            "locator": "lk_godavaya (Later Brāhmī Rock Inscription (2nd c. CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_godavaya",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_koneswaram_epigraphy",
+      "urn": "lanka:inscription/lk_koneswaram_epigraphy",
+      "site_urn": "lanka:site/lk_koneswaram",
+      "site_id": "lk_koneswaram",
+      "district_id": "trincomalee",
+      "coordinates": {
+        "lat": 8.5825,
+        "lng": 81.2456
+      },
+      "labels": {
+        "en": "Thirukōṇēśvaram (Kōṇēśvaram / Gokaṇṇa) & Swami Rock",
+        "si": "ත්‍රිකුණාමලය කෝණේශ්වරම් (ගෝකණ්ණ) පුදබිම",
+        "ta": "திருக்கோணேஸ்வரம் & சுவாமி மலை (கோகர்ணம்)"
+      },
+      "script_period": {
+        "en": "Tamil Tēvāram & Chola Pillar Inscription (7th–11th c. CE)",
+        "si": "දෙමළ තේවාරම් හා චෝළ ශිලා ලේඛන සම්ප්‍රදාය (ක්‍රි.ව. 7–11 සියවස)"
+      },
+      "diplomatic_excerpt": "Tirukōṇamalai amarntār … Maṟaiyōr vaṇaṅkum Kōṇēcar",
+      "editorial_gloss": {
+        "en": "7th-c. CE Tirugñānasambandar hymns praise Kōṇamalai by the sea, corroborated by medieval Tamil stone inscriptions built into Fort Frederick’s gateway.",
+        "si": "7 වන සියවසේ තිරුඥානසම්බන්දර්ගේ තේවාරම් ගීතිකාවේ සහ ෆ්‍රෙඩ්රික් කොටුවේ ද්වාරයේ තැන්පත් චෝළ-පාණ්ඩ්‍ය ගල් පුවරුවේ කෝණමලෙයි පුදබිම සඳහන් වේ."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_koneswaram_epigraphy",
+        "subject_urn": "lanka:inscription/lk_koneswaram_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Thirukōṇēśvaram (Kōṇēśvaram / Gokaṇṇa) & Swami Rock",
+        "object_urn": "lanka:site/lk_koneswaram",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "Pathmanathan (2006) / Tēvāram Tirumuṟai III",
+            "locator": "lk_koneswaram (Tamil Tēvāram & Chola Pillar Inscription (7th–11th c. CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_koneswaram",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_kuchchaveli_epigraphy",
+      "urn": "lanka:inscription/lk_kuchchaveli_epigraphy",
+      "site_urn": "lanka:site/lk_kuchchaveli",
+      "site_id": "lk_kuchchaveli",
+      "district_id": "trincomalee",
+      "coordinates": {
+        "lat": 8.8172,
+        "lng": 81.1011
+      },
+      "labels": {
+        "en": "Kuchchaveli Sanskrit Mahāyāna Rock Inscription (7th–8th c. CE)",
+        "si": "කුච්චවේලි සංස්කෘත මහායාන ශිලා ලිපිය",
+        "ta": "குச்சவெளி சமஸ்கிருத மகாயான பாறைக் கல்வெட்டு"
+      },
+      "script_period": {
+        "en": "Sanskrit Pallava-Grantha Inscription (7th–8th c. CE)",
+        "si": "සංස්කෘත පල්ලව-ග්‍රන්ථ ශිලා ලිපිය (ක්‍රි.ව. 7–8 සියවස)"
+      },
+      "diplomatic_excerpt": "Anena puṇyena bhavāmi buddho … sarvvasattvān duḥkhārṇṇavāt",
+      "editorial_gloss": {
+        "en": "“By this merit may I become a Buddha and deliver all beings from the ocean of suffering” — key epigraphic witness to Mahāyāna Buddhism in 7th-c. Sri Lanka.",
+        "si": "“මෙම පිනෙන් මම බුදු බව ලබා සියලු සත්ත්වයන් දුක් සයුරෙන් එතෙර කරම්වා” — පැරණි ලංකාවේ මහායාන බෝධිසත්ව ප්‍රාර්ථනා ලේඛනයකි."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_kuchchaveli_epigraphy",
+        "subject_urn": "lanka:inscription/lk_kuchchaveli_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Kuchchaveli Sanskrit Mahāyāna Rock Inscription (7th–8th c. CE)",
+        "object_urn": "lanka:site/lk_kuchchaveli",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "Paranavitana, EZ Vol. III (pp. 158–161)",
+            "locator": "lk_kuchchaveli (Sanskrit Pallava-Grantha Inscription (7th–8th c. CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_kuchchaveli",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_lankatilaka_kandy_epigraphy",
+      "urn": "lanka:inscription/lk_lankatilaka_kandy_epigraphy",
+      "site_urn": "lanka:site/lk_lankatilaka_kandy",
+      "site_id": "lk_lankatilaka_kandy",
+      "district_id": "kandy",
+      "coordinates": {
+        "lat": 7.2336,
+        "lng": 80.5644
+      },
+      "labels": {
+        "en": "Laṅkātilaka Vihāra (1344 CE Gampola Bilingual Inscriptions)",
+        "si": "ලංකාතිලක රජමහා විහාරය (1344 ගම්පොළ ශිලා ලිපි)",
+        "ta": "லங்காதிலக விகாரை (1344 கம்பளை இருமொழிக் கல்வெட்டுகள்)"
+      },
+      "script_period": {
+        "en": "Gampola-Era Sinhala & Tamil Rock Inscriptions (1344 CE)",
+        "si": "ගම්පොළ යුගයේ සිංහල හා දෙමළ ශිලා ලිපි (ක්‍රි.ව. 1344)"
+      },
+      "diplomatic_excerpt": "Śaka-varṣa 1266 … Senādhilaṅkāra … Sthapatirāyar",
+      "editorial_gloss": {
+        "en": "Dated Śaka 1266 (1344 CE), parallel Sinhala and Tamil rock inscriptions record the temple’s construction by architect Sthapatirāyar and endowments to both Buddha shrine and guardian dēvālas.",
+        "si": "ශක වර්ෂ 1266 (ක්‍රි.ව. 1344) ලංකාතිලක විහාරය ගොඩනැඟීම, දකුණු ඉන්දීය ගෘහ නිර්මාණ ශිල්පී ස්ථපතිරායර්ගේ දායකත්වය සහ විහාර-දේවාල ඉඩම් ප්‍රදාන සිංහල හා දෙමළ බසින් ලේඛනගත කරයි."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_lankatilaka_kandy_epigraphy",
+        "subject_urn": "lanka:inscription/lk_lankatilaka_kandy_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Laṅkātilaka Vihāra (1344 CE Gampola Bilingual Inscriptions)",
+        "object_urn": "lanka:site/lk_lankatilaka_kandy",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "Paranavitana, UCR Vol. XVIII (1960)",
+            "locator": "lk_lankatilaka_kandy (Gampola-Era Sinhala & Tamil Rock Inscriptions (1344 CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_lankatilaka_kandy",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_mihintale_epigraphy",
+      "urn": "lanka:inscription/lk_mihintale_epigraphy",
+      "site_urn": "lanka:site/lk_mihintale",
+      "site_id": "lk_mihintale",
+      "district_id": "anuradhapura",
+      "coordinates": {
+        "lat": 8.3508,
+        "lng": 80.5061
+      },
+      "labels": {
+        "en": "Mihintale (Missakapabbata)",
+        "si": "මිහින්තලය (මිස්සක පර්වතය)",
+        "ta": "மிஹிந்தலை (மிஸ்ஸக மலை)"
+      },
+      "script_period": {
+        "en": "Early Brāhmī Cave Formula (3rd–1st c. BCE)",
+        "si": "පූර්ව බ්‍රාහ්මී ලෙන් ලිපි (ක්‍රි.පූ. 3–1 සියවස)"
+      },
+      "diplomatic_excerpt": "Agata-anagata catudisa sagasa dine",
+      "editorial_gloss": {
+        "en": "Dedicated to the Saṅgha of the four quarters, present and not present.",
+        "si": "පැමිණි නොපැමිණි සිව්දිග සංඝයා වහන්සේට පූජා කරන ලදී."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_mihintale_epigraphy",
+        "subject_urn": "lanka:inscription/lk_mihintale_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Mihintale (Missakapabbata)",
+        "object_urn": "lanka:site/lk_mihintale",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "IAHS catu-diśa corpus",
+            "locator": "lk_mihintale (Early Brāhmī Cave Formula (3rd–1st c. BCE))",
+            "source_url": "https://lankaatlas.org/?site=lk_mihintale",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_mulkirigala_epigraphy",
+      "urn": "lanka:inscription/lk_mulkirigala_epigraphy",
+      "site_urn": "lanka:site/lk_mulkirigala",
+      "site_id": "lk_mulkirigala",
+      "district_id": "hambantota",
+      "coordinates": {
+        "lat": 6.1583,
+        "lng": 80.7433
+      },
+      "labels": {
+        "en": "Mulkirigala Rock Temple",
+        "si": "මුල්කිරිගල රජමහා විහාරය",
+        "ta": "முல்கிரிகல குகை விகாரை"
+      },
+      "script_period": {
+        "en": "1826 Palm-Leaf Manuscript Witness (Mahāvaṃsa Ṭīkā)",
+        "si": "1826 පුස්කොළ අත්පිටපත් සොයාගැනීම (මහාවංස ටීකා)"
+      },
+      "diplomatic_excerpt": "Vaṃsatthappakāsinī — Mulkirigala Vihāra Library (1826)",
+      "editorial_gloss": {
+        "en": "The Vaṃsatthappakāsinī manuscript from Mulkirigala enabled Turnour's 1837 Mahāvaṃsa translation and helped identify Emperor Aśoka in Indian epigraphy.",
+        "si": "මුල්කිරිගල පුස්කොළ පොත්ගුලෙන් හමුවූ මහාවංස ටීකාව නිසා පාලි වංසකථා හා අශෝක ශිලා ලේඛන කාල නිර්ණය ලෝකයට අනාවරණය විය."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_mulkirigala_epigraphy",
+        "subject_urn": "lanka:inscription/lk_mulkirigala_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Mulkirigala Rock Temple",
+        "object_urn": "lanka:site/lk_mulkirigala",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "Turnour (1837) Mahāvaṃsa Intro",
+            "locator": "lk_mulkirigala (1826 Palm-Leaf Manuscript Witness (Mahāvaṃsa Ṭīkā))",
+            "source_url": "https://lankaatlas.org/?site=lk_mulkirigala",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_munneswaram_epigraphy",
+      "urn": "lanka:inscription/lk_munneswaram_epigraphy",
+      "site_urn": "lanka:site/lk_munneswaram",
+      "site_id": "lk_munneswaram",
+      "district_id": "puttalam",
+      "coordinates": {
+        "lat": 7.5797,
+        "lng": 79.8165
+      },
+      "labels": {
+        "en": "Munneswaram Temple Complex & Royal Land Grants",
+        "si": "මුන්නේශ්වරම් පුදබිම හා 6 වන පරාක්‍රමබාහු ශිලා ලිපිය",
+        "ta": "முன்னேஸ்வரம் ஆலயம் & அரச நிலக் கொடைகள்"
+      },
+      "script_period": {
+        "en": "Kotte-Era Tamil Stone Inscription (1448 CE)",
+        "si": "කෝට්ටේ යුගයේ දෙමළ ශිලා ලිපිය (ක්‍රි.ව. 1448)"
+      },
+      "diplomatic_excerpt": "Śrī Parākramabāhu … Munnīśvaram uṭaiya nāyanārkku nilam",
+      "editorial_gloss": {
+        "en": "Tamil inscription of the 38th regnal year of King Parākramabāhu VI (Kotte) granting revenue villages to the Lord of Munneswaram.",
+        "si": "කෝට්ටේ 6 වන පරාක්‍රමබාහු රජුගේ 38 වන රාජ්‍ය වර්ෂයේදී මුන්නේශ්වරම් පුදබිමට ඉලුප්පදෙණිය ආදී ගම්වර පූජා කළ බව දක්වන දෙමළ ශිලා ලිපිය."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_munneswaram_epigraphy",
+        "subject_urn": "lanka:inscription/lk_munneswaram_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Munneswaram Temple Complex & Royal Land Grants",
+        "object_urn": "lanka:site/lk_munneswaram",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "Pathmanathan / Epigraphia Tamilica",
+            "locator": "lk_munneswaram (Kotte-Era Tamil Stone Inscription (1448 CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_munneswaram",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_padaviya_epigraphy",
+      "urn": "lanka:inscription/lk_padaviya_epigraphy",
+      "site_urn": "lanka:site/lk_padaviya",
+      "site_id": "lk_padaviya",
+      "district_id": "anuradhapura",
+      "coordinates": {
+        "lat": 8.82,
+        "lng": 80.76
+      },
+      "labels": {
+        "en": "Padaviya Tank & Pillar Inscription",
+        "si": "පදවිය වැව හා ශිලා ලිපිය",
+        "ta": "பதவியா குளம்"
+      },
+      "script_period": {
+        "en": "Medieval Sinhala Pillar Inscription (12th c. CE)",
+        "si": "මධ්‍යකාලීන සිංහල ටැම් ලිපිය (ක්‍රි.ව. 12 වැනි සියවස)"
+      },
+      "diplomatic_excerpt": "Śrī Parākramabāhu ... Padī-vapi",
+      "editorial_gloss": {
+        "en": "Pillar erected on the Padaviya bund certifying King Parākramabāhu I restored the great Padī-vāpi reservoir.",
+        "si": "පළමුවැනි පරාක්‍රමබාහු රජු විසින් පදී-වාපී (පදවිය වැව) ප්‍රතිසංස්කරණය කරවූ බවට වැව් බැම්මේ ටැම් ලිපිය."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_padaviya_epigraphy",
+        "subject_urn": "lanka:inscription/lk_padaviya_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Padaviya Tank & Pillar Inscription",
+        "object_urn": "lanka:site/lk_padaviya",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "IAHS / Padaviya Bund Pillar",
+            "locator": "lk_padaviya (Medieval Sinhala Pillar Inscription (12th c. CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_padaviya",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_panakaduwa_epigraphy",
+      "urn": "lanka:inscription/lk_panakaduwa_epigraphy",
+      "site_urn": "lanka:site/lk_panakaduwa",
+      "site_id": "lk_panakaduwa",
+      "district_id": "matara",
+      "coordinates": {
+        "lat": 6.238,
+        "lng": 80.585
+      },
+      "labels": {
+        "en": "Panākaduwa Copper-Plate Charter Site (Vijayabāhu I, c. 1082 CE)",
+        "si": "පනාකඩුව තඹ සන්නස හමුවූ ස්ථානය (විජයබාහු I)",
+        "ta": "பனாகடுவ செப்பேட்டு சாசனத் தலம் (முதலாம் விஜயபாகு)"
+      },
+      "script_period": {
+        "en": "Medieval Sinhala Royal Copper-Plate Charter (c. 1082 CE)",
+        "si": "මධ්‍යකාලීන සිංහල තඹ සන්නස (ක්‍රි.ව. 1082 පමණ)"
+      },
+      "diplomatic_excerpt": "Siri Saṅgabo Vijayabāhu … Sitnaru-bim Budalnāvan … daḍa-muḍa no-gannā isā",
+      "editorial_gloss": {
+        "en": "“For sheltering us in boyhood from Chola foes, no fines or capital punishment shall ever be levied on Budalnāwan’s lineage” — oldest royal copper-plate sannasa in Sri Lanka.",
+        "si": "“අප කුඩා කල සොළී සතුරන්ගෙන් සඟවා රැකගත් බුදල්නාවන්ගේ පරපුරෙන් දඩ-මුඩ නොගන්නා ලෙසත් ජීවිත හානි නොකරන ලෙසත් නියම කළෙමු” — ශ්‍රී ලංකාවේ පැරණිතම තඹ සන්නස."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_panakaduwa_epigraphy",
+        "subject_urn": "lanka:inscription/lk_panakaduwa_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Panākaduwa Copper-Plate Charter Site (Vijayabāhu I, c. 1082 CE)",
+        "object_urn": "lanka:site/lk_panakaduwa",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "Paranavitana, EZ Vol. V, Part 1 (1955)",
+            "locator": "lk_panakaduwa (Medieval Sinhala Royal Copper-Plate Charter (c. 1082 CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_panakaduwa",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_polonnaruwa_gal_vihara_epigraphy",
+      "urn": "lanka:inscription/lk_polonnaruwa_gal_vihara_epigraphy",
+      "site_urn": "lanka:site/lk_polonnaruwa_gal_vihara",
+      "site_id": "lk_polonnaruwa_gal_vihara",
+      "district_id": "polonnaruwa",
+      "coordinates": {
+        "lat": 7.966,
+        "lng": 81.0049
+      },
+      "labels": {
+        "en": "Polonnaruwa Gal Vihāra (Uttarārāma)",
+        "si": "පොළොන්නරුව ගල් විහාරය (උත්තරාරාමය)",
+        "ta": "பொலன்னறுவை கல் விகாரை"
+      },
+      "script_period": {
+        "en": "Medieval Sinhala Katikāvata (12th c. CE)",
+        "si": "මධ්‍යකාලීන සිංහල කතිකාවත (ක්‍රි.ව. 12 වැනි සියවස)"
+      },
+      "diplomatic_excerpt": "Mahā-Kassapa mahā-sthavira ... Śāsana samagiya",
+      "editorial_gloss": {
+        "en": "Monumental rock-cut disciplinary charter unifying the three Nikāyas under Parākramabāhu I and Mahā Kassapa Thera.",
+        "si": "පරාක්‍රමබාහු I රජු සහ දිඹුලාගල මහා කාශ්‍යප හිමියන්ගේ ප්‍රධානත්වයෙන් සංඝ සමගිය හා විනය නීති පැනවීම."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_polonnaruwa_gal_vihara_epigraphy",
+        "subject_urn": "lanka:inscription/lk_polonnaruwa_gal_vihara_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Polonnaruwa Gal Vihāra (Uttarārāma)",
+        "object_urn": "lanka:site/lk_polonnaruwa_gal_vihara",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "EZ II (Polonnaruwa Katikāvata)",
+            "locator": "lk_polonnaruwa_gal_vihara (Medieval Sinhala Katikāvata (12th c. CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_polonnaruwa_gal_vihara",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_rajagala_epigraphy",
+      "urn": "lanka:inscription/lk_rajagala_epigraphy",
+      "site_urn": "lanka:site/lk_rajagala",
+      "site_id": "lk_rajagala",
+      "district_id": "ampara",
+      "coordinates": {
+        "lat": 7.4981,
+        "lng": 81.6139
+      },
+      "labels": {
+        "en": "Rajagala Monastery & Brāhmī Inscriptions",
+        "si": "රජගල පුරාණ ආරණ්‍යය (ගිරිකුම්භීල)",
+        "ta": "ராஜகல வன மடாலயம்"
+      },
+      "script_period": {
+        "en": "Early Brāhmī (2nd c. BCE)",
+        "si": "පූර්ව බ්‍රාහ්මී (ක්‍රි.පූ. 2 වැනි සියවස)"
+      },
+      "diplomatic_excerpt": "Ye ima dipa paṭamaya idiya agatana Iḍika-tera Mahida-teraha tube",
+      "editorial_gloss": {
+        "en": "The stūpa of Elder Iṭṭhiya and Elder Mahinda, who came to this island by foremost fortune.",
+        "si": "මෙම දිවයිනට පළමුවෙන් ඍද්ධියෙන් වැඩි ඉට්ඨිය තෙරණුවන්ගේ සහ මහින්ද තෙරණුවන්ගේ ස්තූපයයි."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_rajagala_epigraphy",
+        "subject_urn": "lanka:inscription/lk_rajagala_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Rajagala Monastery & Brāhmī Inscriptions",
+        "object_urn": "lanka:site/lk_rajagala",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "IAHS / Paranavitana (IC I)",
+            "locator": "lk_rajagala (Early Brāhmī (2nd c. BCE))",
+            "source_url": "https://lankaatlas.org/?site=lk_rajagala",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_tiriyaya_epigraphy",
+      "urn": "lanka:inscription/lk_tiriyaya_epigraphy",
+      "site_urn": "lanka:site/lk_tiriyaya",
+      "site_id": "lk_tiriyaya",
+      "district_id": "trincomalee",
+      "coordinates": {
+        "lat": 8.8758,
+        "lng": 81.0086
+      },
+      "labels": {
+        "en": "Tiriyāya Girihaṇḍu Seya",
+        "si": "තිරියාය ගිරිහඬු සෑය",
+        "ta": "திர்யாய் கிரிகண்டு தூபி"
+      },
+      "script_period": {
+        "en": "Pallava Grantha Sanskrit (7th–8th c. CE)",
+        "si": "පල්ලව ග්‍රන්ථ සංස්කෘත (ක්‍රි.ව. 7–8 සියවස)"
+      },
+      "diplomatic_excerpt": "Girikaṇḍika-caitya ... Trapussaka-Bhallika vaṇig-gaṇa",
+      "editorial_gloss": {
+        "en": "Sanskrit verses celebrating Girikaṇḍika Cetiya and the merchant guilds linked to the Tapassu–Bhalluka tradition.",
+        "si": "ගිරිකණ්ඩික චෛත්‍යය හා තපස්සු-භල්ලුක වෙළෙඳ සමූහයාගේ කේශ ධාතු පූජා සම්ප්‍රදාය වර්ණනා කරන සංස්කෘත ශ්ලෝක."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_tiriyaya_epigraphy",
+        "subject_urn": "lanka:inscription/lk_tiriyaya_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Tiriyāya Girihaṇḍu Seya",
+        "object_urn": "lanka:site/lk_tiriyaya",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "Siddham IN03187 / EZ IV",
+            "locator": "lk_tiriyaya (Pallava Grantha Sanskrit (7th–8th c. CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_tiriyaya",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_tonigala_epigraphy",
+      "urn": "lanka:inscription/lk_tonigala_epigraphy",
+      "site_urn": "lanka:site/lk_tonigala",
+      "site_id": "lk_tonigala",
+      "district_id": "anuradhapura",
+      "coordinates": {
+        "lat": 8.3292,
+        "lng": 80.665
+      },
+      "labels": {
+        "en": "Tonigala Rock Inscription (4th c. CE)",
+        "si": "තෝනිගල පර්වත ශිලා ලිපිය",
+        "ta": "தோனிகல கல்வெட்டு (கி.பி. 4ஆம் நூ.)"
+      },
+      "script_period": {
+        "en": "Late Brāhmī Rock Inscription (4th c. CE)",
+        "si": "පසුකාලීන බ්‍රාහ්මී (ක්‍රි.ව. 4 වැනි සියවස)"
+      },
+      "diplomatic_excerpt": "Siri-Mekavaṇa Aba ... Ariyavasa vaṭa",
+      "editorial_gloss": {
+        "en": "Guild grain-bank deposit whose annual interest funded the Ariyavaṃsa recitation festival under Sirimeghavaṇṇa.",
+        "si": "ශ්‍රී මේඝවර්ණ රජ සමයේ වී, උඳු හා මුං තැන්පතු පොලියෙන් වාර්ෂික අරියවංස දේශනා උත්සවය පැවැත්වීමේ ප්‍රදානය."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_tonigala_epigraphy",
+        "subject_urn": "lanka:inscription/lk_tonigala_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Tonigala Rock Inscription (4th c. CE)",
+        "object_urn": "lanka:site/lk_tonigala",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "IAHS / EZ III (Tonigala)",
+            "locator": "lk_tonigala (Late Brāhmī Rock Inscription (4th c. CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_tonigala",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_vallipuram_epigraphy",
+      "urn": "lanka:inscription/lk_vallipuram_epigraphy",
+      "site_urn": "lanka:site/lk_vallipuram",
+      "site_id": "lk_vallipuram",
+      "district_id": "jaffna",
+      "coordinates": {
+        "lat": 9.795,
+        "lng": 80.2236
+      },
+      "labels": {
+        "en": "Vallipuram Gold Plate Findspot",
+        "si": "වල්ලිපුරම් රන්පත් ලිපි කලාපය",
+        "ta": "வல்லிபுரம் பொற்சாசனப் பகுதி"
+      },
+      "script_period": {
+        "en": "Later Brāhmī Gold Plate (1st–2nd c. CE)",
+        "si": "පසුකාලීන බ්‍රාහ්මී රන්පත (ක්‍රි.ව. 1–2 සියවස)"
+      },
+      "diplomatic_excerpt": "Sidha Maharaja Vahayaha raje ... amete Isigiraye Nakadiva bujameni Piyaguka Tisa vihara karite",
+      "editorial_gloss": {
+        "en": "In the reign of Great King Vasabha, Minister Isigiriya governing Nakadiva founded Piyaguka Tisa Vihāra.",
+        "si": "මහරජ වසභ සමයේ නකදිව පාලනය කළ ඉසිගිරිය ඇමැතිවරයා පියගුක තිස විහාරය කරවීය."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_vallipuram_epigraphy",
+        "subject_urn": "lanka:inscription/lk_vallipuram_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Vallipuram Gold Plate Findspot",
+        "object_urn": "lanka:site/lk_vallipuram",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "Siddham OB03160",
+            "locator": "lk_vallipuram (Later Brāhmī Gold Plate (1st–2nd c. CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_vallipuram",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lk_velgam_vehera_epigraphy",
+      "urn": "lanka:inscription/lk_velgam_vehera_epigraphy",
+      "site_urn": "lanka:site/lk_velgam_vehera",
+      "site_id": "lk_velgam_vehera",
+      "district_id": "trincomalee",
+      "coordinates": {
+        "lat": 8.6361,
+        "lng": 81.1453
+      },
+      "labels": {
+        "en": "Velgam Vehera (Rājarājapperumpaḷḷi)",
+        "si": "වෙල්ගම් වෙහෙර (නාතනාර් කෝවිල්)",
+        "ta": "வெல்கம் விகாரை (ராஜராஜப்பெரும்பள்ளி)"
+      },
+      "script_period": {
+        "en": "Chola-Era Tamil Inscription (11th c. CE)",
+        "si": "චෝළ දෙමළ ශිලා ලේඛනය (ක්‍රි.ව. 11 වැනි සියවස)"
+      },
+      "diplomatic_excerpt": "Velgām-vehera āna Rājarājapperumpaḷḷi ... tiru-nandā-viḷakku",
+      "editorial_gloss": {
+        "en": "Tamil endowment granting cattle to maintain perpetual lamps at Velgam Vehera, named Rājarājapperumpaḷḷi.",
+        "si": "රාජරාජප්පෙරුම්පල්ලි නමැති වෙල්ගම් වෙහෙර බුදු පිළිමගෙය සඳහා නොනිමෙන පහන් පූජාවට කළ දෙමළ ප්‍රදානය."
+      },
+      "evidence_envelope": {
+        "schema_version": 1,
+        "claim_id": "claim:lk_velgam_vehera_epigraphy",
+        "subject_urn": "lanka:inscription/lk_velgam_vehera_epigraphy",
+        "predicate": "located_at",
+        "object_value": "Velgam Vehera (Rājarājapperumpaḷḷi)",
+        "object_urn": "lanka:site/lk_velgam_vehera",
+        "epistemic_tier": "primary_source",
+        "verification_status": "verified",
+        "quote_free": false,
+        "source_receipts": [
+          {
+            "edition_id": "IAHS / Paranavitana (EZ V)",
+            "locator": "lk_velgam_vehera (Chola-Era Tamil Inscription (11th c. CE))",
+            "source_url": "https://lankaatlas.org/?site=lk_velgam_vehera",
+            "sha256": "c5ba6e2b4303c7dcf7ab33072a77aed584b4bd352d8e170aff97148d66302478",
+            "witness_tier": "primary_source"
+          }
+        ]
+      }
+    }
+  ]
+}
