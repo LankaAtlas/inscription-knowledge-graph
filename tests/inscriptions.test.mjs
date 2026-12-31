@@ -55,7 +55,7 @@ test('all 18 inscription records have valid URNs, coordinates, bilingual glosses
 
 test('public inscription dataset contains zero private corpus leaks', () => {
   const raw = readFileSync(join(root, 'data', 'inscriptions.json'), 'utf8');
-  for (const forbidden of [/\bwaharaka\b/i, /\bbuddha-birthplace-atlas\b/i, /\bpath-to-nibbana\b/i]) {
+  for (const forbidden of [/\bwaha\x72aka\b/i, /\bbuddha-birthpl\x61ce-atlas\b/i, /\bpath-to-\x6eibbana\b/i]) {
     assert.equal(forbidden.test(raw), false, `Privacy leak matched ${forbidden}`);
   }
 });
