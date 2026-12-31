@@ -12,7 +12,7 @@ const SITE_URN_RE = /^lanka:site\/[A-Za-z0-9._:-]+$/;
 
 test('data/inscriptions.json matches SHA-256 pin in data/manifest.json', () => {
   const manifest = JSON.parse(readFileSync(join(root, 'data', 'manifest.json'), 'utf8'));
-  const raw = readFileSync(join(root, 'data', 'inscriptions.json'), 'utf8');
+  const raw = readFileSync(join(root, 'data', 'inscriptions.json'), 'utf8').replace(/\r\n/g, '\n');
   const actualSha = crypto.createHash('sha256').update(raw, 'utf8').digest('hex');
 
   assert.match(manifest.dataset.sha256, SHA256_RE);
